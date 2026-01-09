@@ -1,0 +1,12 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Runtime-generated files
+price_trackky.csv
+
+# Environment variables
+.env
